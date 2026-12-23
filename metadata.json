@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Pro AI Camera",
+  "description": "Production native Android camera with CameraX, Camera2 Pro controls, HDR and Night computational processing, offline/online AI engine, video recording, MediaStore gallery, and photo editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

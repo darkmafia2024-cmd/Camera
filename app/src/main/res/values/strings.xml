@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Pixel Pro AI Camera</string>
+    <string name="action_capture_photo">Capture photo</string>
+    <string name="action_start_recording">Start recording</string>
+    <string name="action_stop_recording">Stop recording</string>
+    <string name="action_switch_camera">Switch camera</string>
+    <string name="action_open_gallery">Open gallery</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_share">Share media</string>
+    <string name="action_delete">Delete media</string>
+    <string name="action_edit">Edit photo</string>
+    <string name="action_info">Media info</string>
+    <string name="action_save_copy">Save edited copy</string>
+    <string name="action_ai_analyze">Analyze with AI</string>
+    <string name="action_compare">Hold to compare original</string>
+    <string name="permission_camera_title">Camera Access Required</string>
+    <string name="permission_camera_body">Pixel Pro AI Camera needs camera access to capture real photos, record videos, and run on-device AI scene analysis. Everything stays private on your device unless you enable Online AI.</string>
+    <string name="permission_grant">Allow Camera</string>
+    <string name="permission_open_settings">Open App Settings</string>
+    <string name="gallery_empty_title">No captures yet</string>
+    <string name="gallery_empty_body">Photos and videos saved to DCIM/PixelProAI/ will appear here automatically.</string>
+    <string name="error_storage_generic">Could not save media to DCIM/PixelProAI/. Check available storage.</string>
+</resources>
